@@ -4,6 +4,6 @@ HDIP is an open protocol for turning plain-language requests into compact, machi
 
 - **Spec:** [hdipai/spec](https://github.com/hdipai/spec) (HDIP 0.1 draft)
 - **Website and whitepaper:** [hdip.ai](https://hdip.ai)
-- **Packages:** `pip install hdip` · `npm install hdip`
+- **Packages:** `pip install hdip` · `npm install @hdip/core`
 
 Contact: hello@hdip.ai
